@@ -1,0 +1,52 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    BOOST ENERGY DRINK LANDING PAGE                          ║
+║                         COMPLETE FILE STRUCTURE                              ║
+║                                                                              ║
+║  📥 DOWNLOAD ALL FILES BELOW IN THIS ORDER:                                ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+ROOT FILES (Copy these to project root):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✓ package.json
+✓ vite.config.js
+✓ tailwind.config.js
+✓ postcss.config.js
+✓ index.html
+✓ .env.example
+✓ .gitignore
+✓ README.md
+✓ DEVELOPMENT.md
+
+
+SRC FOLDER FILES (Copy to src/):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✓ src/main.jsx
+✓ src/App.jsx
+✓ src/index.css
+
+
+COMPONENTS FOLDER (Copy to src/components/):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✓ src/components/Bottle3D.jsx
+✓ src/components/Hero.jsx
+✓ src/components/Products.jsx
+✓ src/components/Features.jsx
+✓ src/components/Testimonials.jsx
+✓ src/components/Footer.jsx
+
+
+HOOKS FOLDER (Copy to src/hooks/):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✓ src/hooks/useSmoothScroll.js
+✓ src/hooks/useScrollAnimation.js
+
+
+QUICK START:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Download all files from the list above
+2. Create folder structure exactly as shown
+3. cd into project directory
+4. npm install
+5. npm run dev
+
+All 16 files are now individually downloadable! ⬇️
